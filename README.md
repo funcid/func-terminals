@@ -1,5 +1,7 @@
 ﻿# Proof of Concept: Card reader
 
+Вдохновлено видео Veritasium: [The Secret Spy Tech Inside Every Credit Card](https://www.youtube.com/watch?v=YSJY3DvnybE).
+
 Lab-ридер бесконтактных карт на Arduino Uno + PN532. Поднёс карту → Serial → публичные EMV-записи (включая PAN). Нет сертифицированного L1/L2 kernel и нет host-авторизации.
 
 **Прошивка за 3 шага**

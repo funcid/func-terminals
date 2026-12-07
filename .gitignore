@@ -1,0 +1,19 @@
+# Build / IDE
+.pio/
+.vscode/
+.idea/
+*.hex
+*.elf
+*.o
+*.a
+
+# OS / local
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+
+# Arduino local caches
+**/build/
+**/libraries/
